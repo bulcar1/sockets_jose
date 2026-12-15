@@ -1,0 +1,41 @@
+.chat-mensagens {
+  height: 60vh;
+  min-height: 300px;
+  overflow-y: auto;
+}
+
+.mensagem {
+  max-width: 75%;
+  padding: 8px 12px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  word-wrap: break-word;
+}
+
+.mensagem.recebida {
+  background: #e9ecef;
+  margin-right: auto;
+}
+
+.mensagem.propria {
+  background: #730ca3;
+  color: #fff;
+  margin-left: auto;
+}
+
+.mensagem .autor {
+  font-weight: bold;
+  font-size: 0.85rem;
+}
+
+.mensagem .hora {
+  font-size: 0.7rem;
+  opacity: 0.7;
+  text-align: right;
+}
+
+@media (max-width: 767px) {
+  .chat-mensagens {
+    height: 50vh;
+  }
+}
